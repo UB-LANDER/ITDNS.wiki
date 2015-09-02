@@ -1,5 +1,12 @@
 Welcome to the ITDNS wiki!
 ## Week1 Sept.1
+TODO:  
+    1. implement TraCI in Java  
+    2. design work/message flow for the middle-ware  
+    3. mitigate network delay/synchronization  
+    4. create a simple multi-lane map section  
+    5. Java style using: [Google Java Style](https://google.github.io/styleguide/javaguide.html)  
+***
 * How much can we reuse from existing work?
 * Plan for DS-TS integration
     1. Campus Map (start with one intersection)
