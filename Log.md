@@ -1,4 +1,8 @@
 Welcome to the ITDNS wiki!
+## Week 2 Sept. 8
+* Decide work flow, start Class Diagram
+* About DDS
+
 ## Week1 Sept.1
 TODO:  
     1. implement TraCI in Java  
