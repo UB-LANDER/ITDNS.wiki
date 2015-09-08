@@ -1,9 +1,9 @@
 Welcome to the ITDNS wiki!
 ## Week 2 Sept. 8
-TODO: 
-    1. Prepare for meeting with Luke (structure, sequence diagram/message loop) 
-    2. DDS/dead reckoning or other possible synchronization schemes 
-    3. Turns on road 
+TODO:    
+    1. Prepare for meeting with Luke (structure, sequence diagram/message loop)    
+    2. DDS/dead reckoning or other possible synchronization schemes    
+    3. Turns on road    
 *** 
 * Decide work flow, start Class Diagram
 
