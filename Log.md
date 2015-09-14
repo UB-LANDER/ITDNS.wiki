@@ -1,7 +1,7 @@
 Welcome to the ITDNS wiki!
 ## Week 3 Sept. 14
 TODO:   
-    1. Prepare for presentation on Friday    
+    1. Prepare for presentation on Friday (summer review & new plan)    
     2. Look into thread dependency in TS, DS, (look for synchronization points)    
     3. Document set/get functions in TS (Mainish, Jiaming),DS (Guanxiong, Xin)    
 ***
