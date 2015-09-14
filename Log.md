@@ -5,7 +5,7 @@ TODO:
     2. Look into thread dependency in TS, DS, (look for synchronization points)    
     3. Document set/get functions in TS (Mainish, Jiaming),DS (Guanxiong, Xin)    
 ***
-* Prof. Luke: Build middle-ware on DDS     
+* Prof. Luke: Build middle-ware on DDS, Location-triggered pub/sub structure
 
 ## Week 2 Sept. 8
 TODO:    
