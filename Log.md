@@ -1,4 +1,9 @@
 Welcome to the ITDNS wiki!
+## Week 4 Sept. 21  
+TODO:  
+    1. Decide move on with OpenDS, design pub/sub work flow    
+    2. Continue with documenting TS/DS APIs    
+
 ## Week 3 Sept. 14
 TODO:   
     1. Prepare for presentation on Friday (summer review & new plan)    
