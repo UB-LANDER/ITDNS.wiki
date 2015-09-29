@@ -1,4 +1,11 @@
 Welcome to the ITDNS wiki!
+## Week 5 Sept. 29  
+Guanxiong: test on OpenDDS with own code   
+Xin: get TS vehicle within range  
+Jiaming: test on OpenDS, add/remove vehicles  
+Manish: DDS openDS and documentation  
+Shared folder on GoogleDrive  
+
 ## Week 4 Sept. 21  
 TODO:  
     1. Decide move on with OpenDS, design pub/sub work flow    
