@@ -1,4 +1,9 @@
 Welcome to the ITDNS wiki!
+## Week 6,7 Oct. 13   
+Midterm break. 
+Prepare meeting with Luke on development plan with DDS
+Switch to Leanot for documentation. https://leanote.com/
+
 ## Week 5 Sept. 29  
 Guanxiong: test on OpenDDS with own code   
 Xin: get TS vehicle within range  
