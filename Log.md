@@ -1,4 +1,10 @@
 Welcome to the ITDNS wiki!
+## Week 8 Oct. 27  
+Manish will be working with Prof. Wu on building experiment scenarios in OpenDS  
+Xin:Outline design in DDS  
+Jiaming:Test on OpenDS control overrides  
+Guanxiong:Test on DDS import/integrate into other programs  
+
 ## Week 6,7 Oct. 13   
 Midterm break. 
 Prepare meeting with Luke on development plan with DDS
