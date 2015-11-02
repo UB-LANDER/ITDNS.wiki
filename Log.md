@@ -1,4 +1,9 @@
 Welcome to the ITDNS wiki!
+## Week 9 Nov. 2    
+Comments from Luke:  
+* check DDS standards, http://portals.omg.org/dds/omg-dds-standard/   
+* plan for unit test/command-line scripts  
+
 ## Week 8 Oct. 27  
 Manish will be working with Prof. Wu on building experiment scenarios in OpenDS  
 Xin:Outline design in DDS  
