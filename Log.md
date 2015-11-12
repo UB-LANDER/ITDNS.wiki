@@ -1,4 +1,7 @@
 Welcome to the ITDNS wiki!
+## Week 10 Nov.9  
+setup a simple DDS, Prepare demo on TS-DS      
+
 ## Week 9 Nov. 2    
 Comments from Luke:  
 * check DDS standards, http://portals.omg.org/dds/omg-dds-standard/   
