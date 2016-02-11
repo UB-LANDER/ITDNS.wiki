@@ -8,11 +8,11 @@ Welcome to the ITDNS wiki!
 
 ## Week 11 Jan. 28  
 Objectives in the coming semester:
-a. Improve DS-TS
-  1. time synchronization  
-  2. movement smoothing/interpolation  
-  3. deployment plan/test over network  
-b.  Integrate NS-3
+* a. Improve DS-TS  
+    1. time synchronization  
+    2. movement smoothing/interpolation  
+    3. deployment plan/test over network  
+* b. Integrate NS-3      
 
 ## Week 10 Nov.9  
 setup a simple DDS, Prepare demo on TS-DS      
