@@ -1,4 +1,19 @@
 Welcome to the ITDNS wiki!
+
+## Week 12 Feb. 4
+1. clean code & update google Drive Doc  
+2. plan for time syn./ smooth lane-changing  
+3. deploy on lab machine  
+
+
+## Week 11 Jan. 28  
+Objectives in the coming semester:  
++a. Improve DS-TS    
+  1. time synchronization  
+  2. movement smoothing/interpolation  
+  3. deployment plan/test over network  
++b.  Integrate NS-3    
+
 ## Week 10 Nov.9  
 setup a simple DDS, Prepare demo on TS-DS      
 
